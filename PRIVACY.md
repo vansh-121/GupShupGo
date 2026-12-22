@@ -1,8 +1,8 @@
 # GupShupGo Privacy & Cryptography Whitepaper
 
-**Last Updated:** November 11, 2026  
+**Last Updated:** December 22, 2026  
 **Document Classification:** Public Transparency Specification  
-**Version:** 1.2.4
+**Version:** 1.2.6
 
 ---
 

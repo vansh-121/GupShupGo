@@ -17,6 +17,32 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - User blocking with UI improvements
 - Live location sharing and map-based pin picking
 
+## [1.2.6] - 2026-12-22
+
+### Added
+- 📡 **Stronger Offline (Nearby) Chat** — Added background foreground service delivery, read receipts, and improved nearby message reliability when internet is unavailable.
+- 🔐 **Link Phone & Email in Settings** — Add and verify a phone number or email address right from Settings to protect and easily recover your account.
+- 💎 **Faster Pro Checkout & Flexible Plans** — Pricing cards appear right at the top with a pinned subscribe button, one-tap checkout from prompts, and smart default plan selection (Yearly with free trial when eligible, Monthly otherwise).
+- 🎁 **Ad-Reward Perks & Smarter Ad Timing** — Unlock one-time chat catch-up summaries and temporary Ghost Mode by watching a short ad, with improved interstitial ad timing.
+- 🤖 **Grounded GupAI Knowledge Base & App Update Alerts** — More accurate GupAI answers about GupShupGo features, plans, and pricing, plus safer, zero-idle-cost app update email notifications.
+- 🔔 **Notification Permission Prompt** — Clearer, less intrusive notification permission prompting and updated localizations.
+
+### Fixed & Changed
+- Updated version to **1.2.6** (build code **73**).
+- 🛡️ **Nearby Chat Privacy & Sync Fixes** — Isolated nearby message history per signed-in account, kept unsynced outgoing messages deliverable when using "Delete for me", cleared nearby copies on "Clear all chats", and prevented duplicate writes on offline→online reconnection.
+- 📊 **Privacy-Isolated Purchase Funnel Analytics** — Added anonymous, PII-free Firebase Analytics funnel events for Pro checkout and paywall performance.
+
+## [1.2.5] - 2026-11-21
+
+### Added
+- 💎 **Flexible Pro Subscription Plans** — Added Weekly and Yearly subscriptions alongside Monthly (and Founder Lifetime pass), with dynamic Google Play pricing, free trial detection, and savings badges.
+- 🔄 **Real-Time Subscription Sync (RTDN)** — Integrated Google Play Real-Time Developer Notifications for instant renewal, cancellation, hold, and recovery updates.
+- 🛡️ **Billing Grace Period & Pending Payment Support** — Clear payment issue banners during Play grace periods, asynchronous UPI/bank pending payment handling, and 72-hour offline entitlement leeway.
+
+### Fixed & Changed
+- Updated version to **1.2.5** (build code **63**).
+- 🔐 **Obfuscated Account Binding** — SHA-256 account identifier validation on purchases so subscriptions stay bound to the purchasing account.
+
 ## [1.2.4] - 2026-11-11
 
 ### Added
@@ -408,6 +434,8 @@ Documents, pins, view-once media and anonymous-room photos, videos and voice not
 
 | Version | Date | Key Features |
 |---------|------|--------------|
+| 1.2.6 | December 2026 | Offline Chat Foreground Service & Read Receipts, Phone/Email Linking, One-Tap Pro Checkout, Ad-Reward Perks, GupAI KB |
+| 1.2.5 | November 2026 | Weekly & Yearly Subscriptions, Play RTDN Real-Time Sync, Billing Grace Period Banners, Pending Payments |
 | 1.2.4 | November 2026 | Deep Link Navigation Engine, Post-Lookup Auth Safety Guards, Streak Bond Restoration UI |
 | 1.2.3 | October 2026 | Native Lock-Screen Calls (CallKit & Android), VoIP Push Delivery Pipeline, Incoming Call Settings & Diagnostics |
 | 1.2.2 | October 2026 | 16-Language Localization, Profile Invite Cards & Deep Links, Verified Domain Email Delivery, Vault Security |

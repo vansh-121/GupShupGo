@@ -8,7 +8,7 @@
 
 **The Next-Generation, Offline-Capable, Zero-Knowledge Encrypted Messenger, Real-Time Calling Engine & Arcade.**
 
-[![Release: 1.2.4](https://img.shields.io/badge/Release-v1.2.4_(Build_62)-blue.svg?style=flat-square)](CHANGELOG.md)
+[![Release: 1.2.6](https://img.shields.io/badge/Release-v1.2.6_(Build_73)-blue.svg?style=flat-square)](CHANGELOG.md)
 [![Privacy: Zero-Knowledge](https://img.shields.io/badge/Privacy-Zero--Knowledge-10B981.svg?style=flat-square)](PRIVACY.md)
 [![Encryption: Signal Protocol](https://img.shields.io/badge/Encryption-Signal%20Protocol-0284C7.svg?style=flat-square)](PRIVACY.md#3-cryptographic-specification)
 [![Offline: P2P Mesh](https://img.shields.io/badge/Offline-P2P%20Mesh-F59E0B.svg?style=flat-square)](PRIVACY.md#5-decentralized-offline-mesh-protocol)
@@ -66,7 +66,7 @@ GupShupGo ships with 23 core capabilities across 6 functional categories:
 * **Gup AI In-Chat Assistant:** An intelligent assistant residing in its own isolated thread, powered by Groq LLM pipelines for translation, summarization, and query assistance without indexing personal chats.
 
 ### 2. 🔐 Privacy & Cryptography
-* **End-to-End Encryption (Signal Protocol):** Default asynchronous Double Ratchet and X3DH key agreement. Cryptographic operations run on dedicated Dart background isolates (`crypto_worker.dart`) to keep animations fluid.
+* **End-to-End Encryption (Signal Protocol):** Default asynchronous Double Ratchet and X3DH key agreement. Cryptographic operations run on dedicated background isolates to keep animations fluid.
 * **Secret Vault:** Protect sensitive chats behind a dedicated Argon2id memory-hard PIN or biometric fingerprint inside an isolated encrypted database.
 * **View-Once Media:** Self-destructing photos and videos with cryptographic key shredding and Android OS `FLAG_SECURE` screenshot blocking.
 * **Safety Number Verification:** Out-of-band QR code scanning and 60-digit cryptographic fingerprint comparison to verify contact authenticity.
@@ -78,7 +78,7 @@ GupShupGo ships with 23 core capabilities across 6 functional categories:
 * **Live Screen Sharing:** In-call high-definition screen sharing with dedicated presenter and viewer layouts.
 
 ### 4. 📡 Off-Grid Connectivity
-* **Offline Nearby P2P Mesh:** Send messages and files peer-to-peer over Bluetooth Low Energy and Wi-Fi Direct without cell coverage, internet access, or central servers, with automatic cloud sync upon reconnection.
+* **Offline Nearby P2P Mesh:** Send messages and files peer-to-peer over Bluetooth Low Energy and Wi-Fi Direct without cell coverage, internet access, or central servers — with background foreground service delivery, read receipts, account-isolated history, and automatic deduplicated cloud sync upon reconnection.
 
 ### 5. 🎮 Social, Casual Gaming & Profiles
 * **Status Updates (Moments):** 24-hour self-healing encrypted ephemeral text and media stories.
@@ -89,11 +89,11 @@ GupShupGo ships with 23 core capabilities across 6 functional categories:
 * **Contacts & Privacy Management:** Manage friend requests, address book discovery, and block lists.
 
 ### 6. ⚙️ Account, Personalization & System
-* **Phone Number Sign-In:** Frictionless phone OTP verification with multi-device session management.
+* **Phone & Email Account Sign-In / Linking:** Frictionless phone OTP and email verification with in-settings linking for easy account recovery and multi-device session management.
 * **Notifications & Presence:** Granular controls over push alerts, online presence indicators, and last-seen timestamps.
 * **Theming & Personalization:** System-adaptive light and dark themes with per-conversation custom bubble colors and chat backgrounds.
 * **16-Language Internationalization:** Full native localization for English, Hindi, Spanish, Arabic, French, Portuguese, Bengali, Russian, Indonesian, German, Japanese, Chinese Simplified, Urdu, Turkish, Tamil, and Telugu.
-* **GupShupGo Pro & Monetization:** Google Play Billing integration (`in_app_purchase`) supporting monthly/yearly tiers, paired with lightweight, privacy-isolated Google AdMob banner units.
+* **GupShupGo Pro & Monetization:** Google Play Billing integration supporting weekly, monthly, yearly (with eligible free trials), and lifetime tiers, plus optional rewarded-ad unlocks and privacy-isolated Google AdMob banner units.
 
 ---
 
